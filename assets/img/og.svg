@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FAFAF8"/>
+
+  <!-- accent rule -->
+  <rect x="80" y="80" width="64" height="4" fill="#7DAA8F"/>
+
+  <text x="164" y="90" font-family="Helvetica Neue, Helvetica, Arial" font-size="19"
+        font-weight="600" letter-spacing="3.4" fill="#6B6459">UI/UX DESIGNER</text>
+
+  <g font-family="Helvetica Neue, Helvetica, Arial" font-weight="700" font-size="86"
+     letter-spacing="-3.4" fill="#1F2D24">
+    <text x="78" y="270">Mobile apps,</text>
+    <text x="78" y="360">web products and</text>
+    <text x="78" y="450">emails that</text>
+  </g>
+
+  <text x="468" y="450" font-family="Georgia, Times New Roman, serif"
+        font-size="92" font-weight="400" letter-spacing="-2" fill="#7DAA8F">behave.</text>
+
+  <rect x="80" y="520" width="1040" height="1" fill="#1F2D24" opacity="0.16"/>
+
+  <text x="78" y="573" font-family="Helvetica Neue, Helvetica, Arial" font-size="28"
+        font-weight="700" letter-spacing="-1" fill="#1F2D24">Kripa Kadel<tspan fill="#7DAA8F">.</tspan></text>
+
+  <text x="1122" y="573" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial"
+        font-size="17" font-weight="600" letter-spacing="2.6" fill="#6B6459">MOBILE · WEB · EMAIL</text>
+</svg>
