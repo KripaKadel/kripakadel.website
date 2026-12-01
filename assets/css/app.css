@@ -614,28 +614,9 @@ body.menu-open {
   color: var(--ink);
   letter-spacing: var(--ls-display);
   white-space: nowrap;
-  /* Two lines: "Crafting experiences" / "that matter." */
+  /* Two lines, split where hero.headline in content.js has a "\n". */
   margin-bottom: var(--sp-6);
   display: inline-block;
-}
-
-.hero__title-line2 {
-  position: relative;
-  display: inline-block;
-}
-
-/* The headline is set plain, with no accent word, so the hand-drawn
-   underline under "experiences" is hidden. */
-.hero__title-underline {
-  display: none !important;
-}
-
-.hero__title-underline {
-  display: block;
-  width: 100%;
-  height: 14px;
-  margin-top: 4px;
-  /* Headline text to accent underline: 24px total visual gap */
 }
 
 .hero__actions {
@@ -1550,7 +1531,7 @@ body.menu-open {
 
 .wshow__meta div {
   display: grid;
-  grid-template-columns: 5.5rem minmax(0, 1fr);
+  grid-template-columns: 7rem minmax(0, 1fr);
   gap: var(--sp-4);
 }
 

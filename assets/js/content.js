@@ -30,7 +30,7 @@ window.PORTFOLIO = {
     available: true,
     availability: 'Available for freelance — [MONTH YEAR]',
     eyebrow: 'Product designer',
-    headline: "Hey, I'm Kripa",
+    headline: 'Solving Problems\nThrough Thoughtful Design',
     intro:
       "2+ years of experience turning complex ideas into intuitive, human-centered interfaces.",
     // The picture in the hero Polaroid. The About section keeps its own
@@ -71,7 +71,10 @@ window.PORTFOLIO = {
       category: 'Web App · LMS · SaaS',
       disciplines: ['Product Design', 'Web App', 'Design System'],
       platform: 'Web · Responsive',
-      year: '[2025]',
+      year: '2026',
+      // ↓ Role and Project Scope on the homepage card.
+      position: 'Product Designer',
+      scope: 'SaaS · LMS · Web App · EdTech',
       role: ['Product design', 'Information architecture', 'User flows', 'UI design', 'Design system', 'Dashboards & analytics'],
       timeline: '[e.g. 10 weeks]',
       team: '[e.g. Solo designer, working with 2 engineers and the founder]',
@@ -169,7 +172,9 @@ window.PORTFOLIO = {
       category: 'Mobile App · Streaming',
       disciplines: ['Product Design', 'Mobile', 'Design System'],
       platform: 'Mobile · Tablet',
-      year: '[2026]',
+      year: '2026',
+      position: 'Product Designer',
+      scope: 'Streaming · Entertainment · Mobile App',
       role: ['Product design', 'Information architecture', 'UI design', 'Design system', 'Light & dark themes', 'Tablet layouts'],
       timeline: '[e.g. 8 weeks]',
       team: '[e.g. Solo designer, working with the founder and 2 engineers]',
@@ -271,7 +276,9 @@ window.PORTFOLIO = {
       category: 'Mobile App · Travel Booking',
       disciplines: ['Product Design', 'Mobile', 'UI'],
       platform: 'iOS · Android',
-      year: '[2025]',
+      year: '2025',
+      position: 'Product Designer',
+      scope: 'Travel · Trekking · Booking Platform · Mobile App',
       role: ['Product design', 'User flows', 'Wireframes', 'UI design', 'Component library', 'Guide app screens'],
       timeline: '[e.g. 6 weeks]',
       team: '[e.g. Solo designer, working with the founder]',
@@ -484,7 +491,6 @@ window.PORTFOLIO = {
     //   domain address (hello@yourdomain.com) when you have one.
     email: 'kreepakadel@gmail.com',
     emailSubject: 'Project enquiry',
-    responseNote: 'I reply to everything within [N] working days.',
   },
 
   /* --- Links ------------------------------------------------------------- */

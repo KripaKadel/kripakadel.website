@@ -265,15 +265,9 @@
       /* Left Column */
       '<div class="hero__col-left">' +
       '<div class="hero__eyebrow-tag reveal" style="--reveal-delay:60ms">' + esc(h.eyebrow || 'Product designer') + '</div>' +
+      /* hero.headline in content.js; a "\n" in it sets the line break. */
       '<h1 class="hero__title reveal" style="--reveal-delay:120ms">' +
-      'Crafting ' +
-      '<span class="hero__title-line2">experiences' +
-      '<svg class="hero__title-underline" viewBox="0 0 180 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
-      '<path d="M2 7C30 2 80 10 120 4C145 2 168 7 178 5" stroke="var(--hero-accent, var(--signal))" stroke-width="3.2" stroke-linecap="round"/>' +
-      '<path d="M8 10C40 6 90 11 130 6C150 4 170 9 176 8" stroke="var(--hero-accent, var(--signal))" stroke-width="2" stroke-linecap="round" opacity="0.6"/>' +
-      '</svg>' +
-      '</span><br>' +
-      'that matter.' +
+      String(h.headline || '').split('\n').map(esc).join('<br>') +
       '</h1>' +
       '<p class="hero__intro-desc reveal" style="--reveal-delay:180ms">' + txt(h.intro) + '</p>' +
       '<div class="hero__actions reveal" style="--reveal-delay:210ms">' +
@@ -367,8 +361,8 @@
 
     function item(p, i) {
       var href = ROOT + 'work/' + p.slug + '/';
-      var role = (p.role || []).slice(0, 2).join(', ');
-      var scope = (p.disciplines || []).join(', ');
+      var role = p.position || (p.role || []).slice(0, 2).join(', ');
+      var scope = p.scope || (p.disciplines || []).join(', ');
       var tone = p.showcaseTone ? ' wshow__item--' + esc(p.showcaseTone) : '';
       return '<article class="wshow__item' + tone + '" id="work-' + esc(p.slug) + '" data-wshow-item="' + i + '">' +
         '<div class="wshow__info reveal">' +
@@ -378,7 +372,7 @@
         '<dl class="wshow__meta">' +
         '<div><dt>Year</dt><dd>' + txt(p.year) + '</dd></div>' +
         (role ? '<div><dt>Role</dt><dd>' + txt(role) + '</dd></div>' : '') +
-        (scope ? '<div><dt>Scope</dt><dd>' + txt(scope) + '</dd></div>' : '') +
+        (scope ? '<div><dt>Project Scope</dt><dd>' + txt(scope) + '</dd></div>' : '') +
         '</dl>' +
         '<a class="wshow__btn" href="' + esc(href) + '">View case study' + ARROW + '</a>' +
         '</div>' +
@@ -683,7 +677,7 @@
       '<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>' +
       '</div>' +
       '<div class="contact__foot">' +
-      '<p class="label">' + txt(c.responseNote) + '</p>' +
+      (c.responseNote ? '<p class="label">' + txt(c.responseNote) + '</p>' : '') +
       '<ul class="socials">' +
       P.socials.map(function (s) {
         return '<li>' + (isPh(s.url)
