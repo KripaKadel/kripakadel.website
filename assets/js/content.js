@@ -506,5 +506,5 @@ window.PORTFOLIO = {
 
   /* Set to false when you've replaced the placeholders and want the
      bottom-right draft badge to disappear. */
-  draftMode: true,
+  draftMode: false,
 };
