@@ -76,8 +76,8 @@ window.PORTFOLIO = {
       position: 'Product Designer',
       scope: 'SaaS · LMS · Web App · EdTech',
       role: ['Product design', 'Information architecture', 'User flows', 'UI design', 'Design system', 'Dashboards & analytics'],
-      timeline: '[e.g. 10 weeks]',
-      team: '[e.g. Solo designer, working with 2 engineers and the founder]',
+      timeline: '2 months',
+      team: 'Solo designer',
       cover: { src: '', alt: '' },
       thumb: { src: 'assets/img/work/siknekura-thumb.jpg', kind: 'desktop', alt: 'Siknekura sign-in screen: a Welcome Back form beside a violet panel reading Upgrade Your Skills, Shape Your Future, with a preview of the course catalogue' },
       hero: { src: 'assets/img/work/siknekura-hero.jpg', kind: 'desktop', alt: 'Siknekura tutor dashboard: total revenue, students, courses and rating, an earnings overview chart, available balance, and the tutor’s courses' },
@@ -95,7 +95,7 @@ window.PORTFOLIO = {
       challenge:
         'Each of the four modes has a different rhythm. A course is long and self-paced. A learning path is short and daily. An exam is timed and silent. A community is open-ended and social. Stitched together carelessly, they become four products sharing a logo: four navigations, four ideas of progress, and four places to pay. The platform also has two sides. Tutors need to price, publish, teach live and get paid, and those tools cannot leak into the student experience or the other way round. On top of that, the audience ranges from a first-time online learner to someone preparing for a government exam, in English and in Nepali.',
       approach:
-        'I owned the product design: the structure, the flows for both students and tutors, every screen, and the design system underneath. I started with the navigation, because where each mode lives and what the modes share had to be settled before any single screen made sense. Then I designed each mode around its own core loop, and built the tutor portal last, once I knew exactly what a tutor was publishing into. [ADD ONE SENTENCE: who you worked with and the constraints you designed inside, e.g. the brief, the deadline, what engineering had already built.]',
+        'I owned the product design: the structure, the flows for both students and tutors, every screen, and the design system underneath. I started with the navigation, because where each mode lives and what the modes share had to be settled before any single screen made sense. Then I designed each mode around its own core loop, and built the tutor portal last, once I knew exactly what a tutor was publishing into. I was the only designer, with two months to cover both the student and tutor sides, so the design system came straight after the navigation. With one person drawing every screen, shared components were what kept the two sides consistent.',
 
       process: [
         {
@@ -158,7 +158,7 @@ window.PORTFOLIO = {
 
       metrics: [],
       outcome:
-        'The design covers both sides of the platform end to end. For students: a guest experience, onboarding, courses with cart, checkout and certificates, learning paths, exam preparation with practice sets, mock tests and results, communities, live classes and subscription plans. For tutors: onboarding, course creation, community management, live class scheduling and a broadcast studio, analytics, revenue and withdrawals. All of it is built from one component library, with an English and Nepali toggle in the header throughout. [ADD WHAT HAPPENED NEXT, and only what is true: was it handed to engineering, built, tested with learners or tutors, presented to a client? If nothing has shipped yet, say that plainly.]',
+        'The design covers both sides of the platform end to end. For students: a guest experience, onboarding, courses with cart, checkout and certificates, learning paths, exam preparation with practice sets, mock tests and results, communities, live classes and subscription plans. For tutors: onboarding, course creation, community management, live class scheduling and a broadcast studio, analytics, revenue and withdrawals. All of it is built from one component library, with an English and Nepali toggle in the header throughout. I designed it solo in two months, and the result is a complete file, with every flow and state for both sides, ready to hand to engineering.',
       reflection:
         'The hardest decisions were about what the four modes should not share. My first instinct was to make everything consistent, and the product got better each time I let a mode behave differently for a good reason: no feedback in exams, no sidebar in a lesson, a dark studio for live teaching. If I started again I would settle the money model earlier. Courses are bought once, communities are monthly, and the platform has its own plans, and I designed those three flows at different times, so they still feel like three checkouts. I would also test the learning path with real learners before anything else. It carries the daily habit, and I designed it on judgement, not evidence.',
       links: [],
@@ -176,8 +176,8 @@ window.PORTFOLIO = {
       position: 'Product Designer',
       scope: 'Streaming · Entertainment · Mobile App',
       role: ['Product design', 'Information architecture', 'UI design', 'Design system', 'Light & dark themes', 'Tablet layouts'],
-      timeline: '[e.g. 8 weeks]',
-      team: '[e.g. Solo designer, working with the founder and 2 engineers]',
+      timeline: '2 months',
+      team: 'Solo designer',
       cover: { src: '', alt: '' },
       thumb: { src: 'assets/img/work/hamrotube-thumb.jpg', kind: 'mobile', alt: 'HamroTube home screen: a featured film with Watch Now and My List, a Continue Watching rail, and genre tiles' },
       hero: { src: 'assets/img/work/hamrotube-hero.jpg', kind: 'mobile', alt: 'HamroTube home screen in light theme, showing the featured film, Continue Watching and Explore the Mix' },
@@ -194,7 +194,7 @@ window.PORTFOLIO = {
       challenge:
         'Short videos and films are browsed in opposite ways. A video feed is endless, cheap to sample, and judged by a thumbnail, a channel name and a view count. A film is a commitment of two hours, chosen by poster, genre, cast and rating. Most products pick one model and build everything around it, so people end up with one app for each mood. Putting both in a single app risks the worst of each: a home screen that feels like two products stapled together, a library that splits in half, and a subscription that makes the free part feel like a trial.',
       approach:
-        'I owned the design end to end: the structure of the app, every screen, and the system underneath them. I started from the navigation, because the question of where films stop and videos start had to be answered before any screen could be drawn, then built the component library and colour tokens early so that light and dark themes were a property of the system rather than a second round of design. [ADD ONE SENTENCE: who you worked with and the constraints you designed inside, e.g. the brief, the deadline, what engineering had already built.]',
+        'I owned the design end to end: the structure of the app, every screen, and the system underneath them. I started from the navigation, because the question of where films stop and videos start had to be answered before any screen could be drawn, then built the component library and colour tokens early so that light and dark themes were a property of the system rather than a second round of design. I was the only designer, with two months for the whole app, so anything I could solve once in the system I did not want to solve again screen by screen.',
 
       process: [
         {
@@ -262,7 +262,7 @@ window.PORTFOLIO = {
 
       metrics: [],
       outcome:
-        'The design covers the whole product, not a highlight reel: onboarding with an interest picker, home, catalogue, film detail, genre browsing, search filters, library, downloads, history, notifications, profile, settings, subscription and billing. That is sixteen screen types across light and dark themes, plus tablet layouts, all built from one component library and one set of colour tokens. [ADD WHAT HAPPENED NEXT, and only what is true: was it handed to engineering, built, tested with anyone, presented to a client? If nothing has shipped yet, say that plainly.]',
+        'The design covers the whole product, not a highlight reel: onboarding with an interest picker, home, catalogue, film detail, genre browsing, search filters, library, downloads, history, notifications, profile, settings, subscription and billing. That is sixteen screen types across light and dark themes, plus tablet layouts, all built from one component library and one set of colour tokens. I designed it solo in two months, and the file is ready to hand to engineering.',
       reflection:
         'The hard part was never a screen, it was the seam between two products, and the navigation took longer to settle than all of the UI that followed. If I started again I would prototype the player and the upload flow much earlier. They are the two moments where the video side and the film side behave most differently, and right now they are the least resolved parts of the file. I also made the Premium decisions on judgement, not evidence. Where the upgrade prompt belongs, and how often it should appear, is exactly the kind of question I would want to test with real viewers before calling it finished.',
       links: [],
@@ -280,8 +280,8 @@ window.PORTFOLIO = {
       position: 'Product Designer',
       scope: 'Travel · Trekking · Booking Platform · Mobile App',
       role: ['Product design', 'User flows', 'Wireframes', 'UI design', 'Component library', 'Guide app screens'],
-      timeline: '[e.g. 6 weeks]',
-      team: '[e.g. Solo designer, working with the founder]',
+      timeline: '2 months',
+      team: 'Solo designer',
       cover: { src: '', alt: '' },
       thumb: { src: 'assets/img/work/next-trekking-thumb.jpg', kind: 'mobile', alt: 'Next Trekking home screen: a greeting, trip search, a 20% off first-trek banner, Popular Now trek cards and Upcoming Fixed Departures' },
       hero: { src: 'assets/img/work/next-trekking-hero.jpg', kind: 'mobile', alt: 'Next Trekking home screen asking Where’s your next trek, with search, a discount banner and popular treks' },
@@ -298,7 +298,7 @@ window.PORTFOLIO = {
       challenge:
         'A trek is not a hotel night. People are committing to two weeks at altitude, often with friends, and the questions they need answered before paying are about effort, route, food, beds and kit, not just a date and a price. Most trekking agencies answer those questions in long PDFs and WhatsApp threads, and handle the booking itself by hand. The app had to hold all of that without turning a trek page into a brochure, let one person book for a group, and keep working after payment, when the questions change from "should I go" to "what do I pack" and "where are they now".',
       approach:
-        'I owned the design from the first flow to the final screens. I mapped the whole journey as a user flow first, from splash and sign-in to booking, payment, cancellation and the review after the trek, and drew low-fidelity wireframes of the main tabs before any visual design. Then I built a small component library, so trek cards, booking cards, tabs and the navigation bar behaved the same everywhere, and designed the guide screens last, from the same parts. [ADD ONE SENTENCE: who you worked with and the constraints you designed inside, e.g. the brief, the deadline, what engineering had already built.]',
+        'I owned the design from the first flow to the final screens. I mapped the whole journey as a user flow first, from splash and sign-in to booking, payment, cancellation and the review after the trek, and drew low-fidelity wireframes of the main tabs before any visual design. Then I built a small component library, so trek cards, booking cards, tabs and the navigation bar behaved the same everywhere, and designed the guide screens last, from the same parts. I was the only designer, with two months to cover both the traveller and the guide, so I kept the library small and reused it wherever I could.',
 
       process: [
         {
@@ -360,7 +360,7 @@ window.PORTFOLIO = {
 
       metrics: [],
       outcome:
-        'The design covers the traveller app end to end: onboarding and sign-in, home, explore by type and region, trek details with description, itinerary, package info, packing list, FAQ and reviews, booking for a group with gear add-ons, payment, the booking list and details in every state, saved treks, profile and settings, blogs, travel tips and emergency contacts. It also covers the guide’s assigned treks and daily updates. All of it is built from one component library. [ADD WHAT HAPPENED NEXT, and only what is true: was it handed to engineering, built, tested with trekkers or guides, presented to a client? If nothing has shipped yet, say that plainly.]',
+        'The design covers the traveller app end to end: onboarding and sign-in, home, explore by type and region, trek details with description, itinerary, package info, packing list, FAQ and reviews, booking for a group with gear add-ons, payment, the booking list and details in every state, saved treks, profile and settings, blogs, travel tips and emergency contacts. It also covers the guide’s assigned treks and daily updates. All of it is built from one component library. I designed it solo in two months, from the first user flow to screens ready to hand to engineering.',
       reflection:
         'The most useful thing I did was finish the user flow before drawing screens. Booking states, the refund note and the review step all came out of following a booking past the payment screen. If I started again I would settle the details that make a booking app trustworthy earlier: prices still appear in both dollars and rupees across the file, and some sample data repeats. I would also take the itinerary and gear screens to a few real trekkers and a guide. Those are the screens I designed on judgement, and they carry the most weight on the day someone decides whether to go.',
       links: [],
