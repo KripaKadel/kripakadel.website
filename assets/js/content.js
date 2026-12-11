@@ -373,7 +373,7 @@ window.PORTFOLIO = {
   email: {
     eyebrow: 'Email design',
     heading: 'A few emails I’ve designed.',
-    body: 'Marketing, product, and lifecycle emails — built to survive Outlook and still look like the brand at 320px.',
+    body: '',
     items: [
       { id: 'e01', label: 'Skincare · Ingredient spotlight', media: { src: 'assets/img/work/e01.webp', kind: 'email', alt: 'Skincare email spotlighting azelaic acid: a hero headline, three benefit callouts around the serum bottle, a product block with a Shop Now button, and trust badges' } },
       { id: 'e02', label: 'Skincare · Seasonal sale', media: { src: 'assets/img/work/e02.jpg', kind: 'email', alt: 'End-of-summer sale email for a skincare brand: group portrait hero, three product category tiles, an offer block and trust badges' } },

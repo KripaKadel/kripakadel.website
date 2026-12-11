@@ -459,7 +459,7 @@
       '<p class="eyebrow reveal">' + esc(e.eyebrow) + '</p>' +
       '<h2 class="h2 reveal" style="--reveal-delay:80ms">' + txt(e.heading) + '</h2>' +
       '</div>' +
-      '<p class="sec-head__body reveal" style="--reveal-delay:160ms">' + txt(e.body) + '</p>' +
+      (e.body ? '<p class="sec-head__body reveal" style="--reveal-delay:160ms">' + txt(e.body) + '</p>' : '') +
       '</header></div>' +
       '<div data-rail-root>' +
       '<div class="rail rail--glass reveal">' +
