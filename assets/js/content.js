@@ -176,7 +176,7 @@ window.PORTFOLIO = {
       position: 'Product Designer',
       scope: 'Streaming · Entertainment · Mobile App',
       role: ['Product design', 'Information architecture', 'UI design', 'Design system', 'Light & dark themes', 'Tablet layouts'],
-      timeline: '2 months',
+      timeline: '1 month',
       team: 'Solo designer',
       cover: { src: '', alt: '' },
       thumb: { src: 'assets/img/work/hamrotube-thumb.jpg', kind: 'mobile', alt: 'HamroTube home screen: a featured film with Watch Now and My List, a Continue Watching rail, and genre tiles' },
@@ -194,7 +194,7 @@ window.PORTFOLIO = {
       challenge:
         'Short videos and films are browsed in opposite ways. A video feed is endless, cheap to sample, and judged by a thumbnail, a channel name and a view count. A film is a commitment of two hours, chosen by poster, genre, cast and rating. Most products pick one model and build everything around it, so people end up with one app for each mood. Putting both in a single app risks the worst of each: a home screen that feels like two products stapled together, a library that splits in half, and a subscription that makes the free part feel like a trial.',
       approach:
-        'I owned the design end to end: the structure of the app, every screen, and the system underneath them. I started from the navigation, because the question of where films stop and videos start had to be answered before any screen could be drawn, then built the component library and colour tokens early so that light and dark themes were a property of the system rather than a second round of design. I was the only designer, with two months for the whole app, so anything I could solve once in the system I did not want to solve again screen by screen.',
+        'I owned the design end to end: the structure of the app, every screen, and the system underneath them. I started from the navigation, because the question of where films stop and videos start had to be answered before any screen could be drawn, then built the component library and colour tokens early so that light and dark themes were a property of the system rather than a second round of design. I was the only designer, with one month for the whole app, so anything I could solve once in the system I did not want to solve again screen by screen.',
 
       process: [
         {
@@ -262,7 +262,7 @@ window.PORTFOLIO = {
 
       metrics: [],
       outcome:
-        'The design covers the whole product, not a highlight reel: onboarding with an interest picker, home, catalogue, film detail, genre browsing, search filters, library, downloads, history, notifications, profile, settings, subscription and billing. That is sixteen screen types across light and dark themes, plus tablet layouts, all built from one component library and one set of colour tokens. I designed it solo in two months, and the file is ready to hand to engineering.',
+        'The design covers the whole product, not a highlight reel: onboarding with an interest picker, home, catalogue, film detail, genre browsing, search filters, library, downloads, history, notifications, profile, settings, subscription and billing. That is sixteen screen types across light and dark themes, plus tablet layouts, all built from one component library and one set of colour tokens. I designed it solo in one month, and the file is ready to hand to engineering.',
       reflection:
         'The hard part was never a screen, it was the seam between two products, and the navigation took longer to settle than all of the UI that followed. If I started again I would prototype the player and the upload flow much earlier. They are the two moments where the video side and the film side behave most differently, and right now they are the least resolved parts of the file. I also made the Premium decisions on judgement, not evidence. Where the upgrade prompt belongs, and how often it should appear, is exactly the kind of question I would want to test with real viewers before calling it finished.',
       links: [],
@@ -280,8 +280,8 @@ window.PORTFOLIO = {
       position: 'Product Designer',
       scope: 'Travel · Trekking · Booking Platform · Mobile App',
       role: ['Product design', 'User flows', 'Wireframes', 'UI design', 'Component library', 'Guide app screens'],
-      timeline: '2 months',
-      team: 'Solo designer',
+      timeline: '3 weeks',
+      team: 'Me and one design intern',
       cover: { src: '', alt: '' },
       thumb: { src: 'assets/img/work/next-trekking-thumb.jpg', kind: 'mobile', alt: 'Next Trekking home screen: a greeting, trip search, a 20% off first-trek banner, Popular Now trek cards and Upcoming Fixed Departures' },
       hero: { src: 'assets/img/work/next-trekking-hero.jpg', kind: 'mobile', alt: 'Next Trekking home screen asking Where’s your next trek, with search, a discount banner and popular treks' },
@@ -298,7 +298,7 @@ window.PORTFOLIO = {
       challenge:
         'A trek is not a hotel night. People are committing to two weeks at altitude, often with friends, and the questions they need answered before paying are about effort, route, food, beds and kit, not just a date and a price. Most trekking agencies answer those questions in long PDFs and WhatsApp threads, and handle the booking itself by hand. The app had to hold all of that without turning a trek page into a brochure, let one person book for a group, and keep working after payment, when the questions change from "should I go" to "what do I pack" and "where are they now".',
       approach:
-        'I owned the design from the first flow to the final screens. I mapped the whole journey as a user flow first, from splash and sign-in to booking, payment, cancellation and the review after the trek, and drew low-fidelity wireframes of the main tabs before any visual design. Then I built a small component library, so trek cards, booking cards, tabs and the navigation bar behaved the same everywhere, and designed the guide screens last, from the same parts. I was the only designer, with two months to cover both the traveller and the guide, so I kept the library small and reused it wherever I could.',
+        'I owned the design from the first flow to the final screens. I mapped the whole journey as a user flow first, from splash and sign-in to booking, payment, cancellation and the review after the trek, and drew low-fidelity wireframes of the main tabs before any visual design. Then I built a small component library, so trek cards, booking cards, tabs and the navigation bar behaved the same everywhere, and designed the guide screens last, from the same parts. I worked with one design intern, and we had three weeks to cover both the traveller and the guide, so we kept the library small and reused it wherever we could.',
 
       process: [
         {
@@ -360,7 +360,7 @@ window.PORTFOLIO = {
 
       metrics: [],
       outcome:
-        'The design covers the traveller app end to end: onboarding and sign-in, home, explore by type and region, trek details with description, itinerary, package info, packing list, FAQ and reviews, booking for a group with gear add-ons, payment, the booking list and details in every state, saved treks, profile and settings, blogs, travel tips and emergency contacts. It also covers the guide’s assigned treks and daily updates. All of it is built from one component library. I designed it solo in two months, from the first user flow to screens ready to hand to engineering.',
+        'The design covers the traveller app end to end: onboarding and sign-in, home, explore by type and region, trek details with description, itinerary, package info, packing list, FAQ and reviews, booking for a group with gear add-ons, payment, the booking list and details in every state, saved treks, profile and settings, blogs, travel tips and emergency contacts. It also covers the guide’s assigned treks and daily updates. All of it is built from one component library. With one design intern, I took it from the first user flow to screens ready to hand to engineering in three weeks.',
       reflection:
         'The most useful thing I did was finish the user flow before drawing screens. Booking states, the refund note and the review step all came out of following a booking past the payment screen. If I started again I would settle the details that make a booking app trustworthy earlier: prices still appear in both dollars and rupees across the file, and some sample data repeats. I would also take the itinerary and gear screens to a few real trekkers and a guide. Those are the screens I designed on judgement, and they carry the most weight on the day someone decides whether to go.',
       links: [],
