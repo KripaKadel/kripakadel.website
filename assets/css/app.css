@@ -2999,7 +2999,7 @@ body.menu-open .draft {
 }
 
 .case-card__title {
-  margin-top: clamp(4rem, 2.5rem + 6vw, 10rem);
+  margin-top: clamp(2rem, 1.25rem + 3vw, 5rem);
   font-size: var(--t-display);
   line-height: var(--lh-display);
   letter-spacing: var(--ls-display);
